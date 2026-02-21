@@ -63,6 +63,21 @@
     }
     section:nth-child(2) {
       flex-direction: row-reverse;
+      
+    @media (max-width: 600px) {
+  section {
+    flex-direction: column;  /* Stacks image and text vertically instead of side by side */
+  }
+
+  section:nth-child(2) {
+    flex-direction: column;  /* Override the zigzag on mobile too */
+  }
+
+  section img {
+    width: 100%;             /* Image takes full width on small screens */
+    height: 200px;
+  }
+}
     }
   </style>
 </head>
